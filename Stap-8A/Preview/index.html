@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="nl" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src 'self' file:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+  <title>PC Organisation Manager — Preview</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="icons.js"></script>
+  <script defer src="data.js"></script>
+  <script defer src="views.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Naar pagina-inhoud</a>
+  <div class="shell">
+    <aside id="sidebar" class="sidebar">
+      <a class="brand" href="#overzicht" aria-label="PC Organisation Manager — overzicht"><span class="brand-mark" data-icon="brand"></span><span class="nav-label">PC Organisation <small>Manager</small></span></a>
+      <nav id="navigation" aria-label="Hoofdnavigatie"></nav>
+      <div class="sidebar-bottom">
+        <div class="local"><span data-icon="shield"></span><span class="nav-label"><strong>Lokale preview</strong><small>Stap 8A · ontwerp</small></span></div>
+        <button id="collapse" class="icon-button" title="Navigatie inklappen" aria-label="Navigatie inklappen" aria-controls="navigation" aria-expanded="true" data-icon="panel"></button>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <button id="menu" class="icon-button mobile-menu" aria-label="Navigatie openen" aria-controls="sidebar" aria-expanded="false" data-icon="menu"></button>
+        <div id="crumb" class="crumb"></div>
+        <div class="top-actions">
+          <span class="demo"><i></i> Demogegevens</span>
+          <button id="theme" class="icon-button" aria-label="Licht thema inschakelen" title="Licht thema inschakelen"></button>
+        </div>
+      </header>
+      <main id="content" tabindex="-1"></main>
+      <footer class="footer"><span data-icon="shield"></span><span>Voorbeeldomgeving · acties worden gesimuleerd</span><span class="footer-end">Stap 8A</span></footer>
+    </div>
+    <button id="scrim" class="scrim" aria-label="Navigatie sluiten" hidden></button>
+  </div>
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <form method="dialog" id="dialog-form">
+      <div class="dialog-head"><h2 id="dialog-title"></h2><button class="icon-button" type="submit" value="cancel" formnovalidate aria-label="Sluiten" data-icon="x"></button></div>
+      <div id="dialog-body"></div>
+      <div class="dialog-actions"><button class="button" type="submit" value="cancel" formnovalidate>Sluiten</button><button class="button primary" id="confirm" type="submit" value="confirm">Bevestigen</button></div>
+    </form>
+  </dialog>
+  <div id="notice" class="notice" role="status"></div>
+</body>
+</html>

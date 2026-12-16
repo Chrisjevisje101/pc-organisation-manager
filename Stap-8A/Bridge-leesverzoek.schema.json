@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PC Organisation Manager — eerste leesadapter",
+  "type": "object",
+  "required": ["v", "id", "action", "args"],
+  "additionalProperties": false,
+  "properties": {
+    "v": { "type": "integer", "const": 1 },
+    "id": { "type": "string", "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$" },
+    "action": { "enum": ["overview.read", "automation.status", "cloud.status", "diagnostics.read"] },
+    "args": { "type": "object", "additionalProperties": false }
+  }
+}
